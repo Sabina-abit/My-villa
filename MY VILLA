@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Villa Escape</title>
+    <style>
+        :root { --primary: #2c3e50; --accent: #d4af37; --text: #333; --bg: #fdfdfd; }
+        body { font-family: 'Playfair Display', serif; margin: 0; color: var(--text); background: var(--bg); line-height: 1.6; }
+        header { height: 80vh; background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('image_487f6c.jpg') center/cover; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+        .hero-text h1 { font-size: 4rem; margin: 0; letter-spacing: 4px; }
+        .hero-text p { font-size: 1.5rem; font-style: italic; }
+        .container { max-width: 1100px; margin: auto; padding: 60px 20px; }
+        .about { text-align: center; margin-bottom: 60px; }
+        .about h2 { font-size: 2.5rem; color: var(--primary); }
+        .about p { max-width: 700px; margin: auto; font-size: 1.1rem; color: #666; }
+        
+        /* High-End Gallery Grid */
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; }
+        .gallery img { width: 100%; height: 300px; object-fit: cover; border-radius: 4px; transition: 0.4s; cursor: pointer; border: 1px solid #eee; }
+        .gallery img:hover { filter: brightness(80%); transform: scale(1.02); }
+        
+        .amenities { background: #f4f4f4; padding: 60px 0; text-align: center; }
+        .amenity-grid { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; margin-top: 30px; }
+        .btn { display: inline-block; background: var(--accent); color: white; padding: 15px 40px; text-decoration: none; border-radius: 50px; margin-top: 30px; font-weight: bold; transition: 0.3s; }
+        .btn:hover { background: var(--primary); }
+        footer { background: var(--primary); color: white; text-align: center; padding: 40px; margin-top: 60px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="hero-text">
+        <h1>The Private Retreat</h1>
+        <p>A Sanatuary of Elegance & Comfort</p>
+    </div>
+</header>
+
+<div class="container">
+    <section class="about">
+        <h2>Experience Absolute Serenity</h2>
+        <p>Welcome to your home away from home. Every corner of this space has been curated to offer a seamless blend of modern luxury and cozy tranquility.</p>
+    </section>
+
+    <div class="gallery">
+        <img src="image_487f6c.jpg" alt="Villa Exterior">
+        <img src="image_48862d.png" alt="Living Area">
+        <img src="image_487f8d.jpg" alt="Bedroom View">
+        <img src="image_488383.png" alt="Modern Kitchen">
+        <img src="image_48864c.png" alt="Lounge Space">
+        <img src="image_488692.png" alt="Dining Detail">
+        <img src="image_487f4a.jpg" alt="Outdoor Relaxation">
+        <img src="image_487f2b.jpg" alt="Master Suite">
+        <img src="image_48866e.png" alt="Amenities">
+        <img src="image_487fab.jpg" alt="Bathroom Luxury">
+    </div>
+</div>
+
+<section class="amenities">
+    <div class="container">
+        <h2>Premium Amenities</h2>
+        <div class="amenity-grid">
+            <div>✓ High-Speed Wi-Fi</div>
+            <div>✓ Designer Kitchen</div>
+            <div>✓ Private Outdoor Space</div>
+            <div>✓ Luxury Linens</div>
+        </div>
+        <a href="#" class="btn">Check Availability</a>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Your Villa Name. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
